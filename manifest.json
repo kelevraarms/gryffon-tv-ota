@@ -1,0 +1,45 @@
+{
+  "launcher": {
+    "name": "Gryffon TV Launcher",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "packageName": "com.gryffontv.launcher",
+    "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/GryffonTV-Launcher.apk"
+  },
+  "bootAnimation": {
+    "version": 1,
+    "zipUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/bootanimation.zip"
+  },
+  "apps": [
+    {
+      "name": "Clipbox",
+      "packageName": "com.clipbox.placeholder",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/clipbox.apk"
+    },
+    {
+      "name": "AK47",
+      "packageName": "com.ak47.placeholder",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/ak47.apk"
+    },
+    {
+      "name": "Falcon Cast",
+      "packageName": "com.falconcast.placeholder",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/falconcast.apk"
+    },
+    {
+      "name": "NordVPN",
+      "packageName": "com.nordvpn.android",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/nordvpn.apk"
+    },
+    {
+      "name": "Downloader",
+      "packageName": "com.esaba.downloader",
+      "versionCode": 1,
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/downloader.apk"
+    }
+  ]
+}
