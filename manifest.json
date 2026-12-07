@@ -59,6 +59,20 @@
       "versionCode": 52,
       "versionName": "1.4.5-ForGoogleAndroidTV",
       "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/Downloader.apk"
+    },
+    {
+      "name": "VLC",
+      "packageName": "org.videolan.vlc",
+      "versionCode": 13070106,
+      "versionName": "3.7.1",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/VLC.apk"
+    },
+    {
+      "name": "Next Player",
+      "packageName": "dev.anilbeesetti.nextplayer",
+      "versionCode": 78,
+      "versionName": "0.21.0",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/NextPlayer.apk"
     }
   ]
 }
