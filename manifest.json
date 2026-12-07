@@ -13,33 +13,52 @@
   "apps": [
     {
       "name": "Clipbox",
-      "packageName": "com.clipbox.placeholder",
-      "versionCode": 1,
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/clipbox.apk"
+      "packageName": "org.clipbox.player",
+      "versionCode": 1632,
+      "versionName": "1.6.3.2",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/ClipBox.apk"
     },
     {
       "name": "AK47",
-      "packageName": "com.ak47.placeholder",
-      "versionCode": 1,
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/ak47.apk"
+      "packageName": "app.aksports.live",
+      "versionCode": 7,
+      "versionName": "1.6",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/AK47Sports.apk"
     },
     {
       "name": "Falcon Cast",
-      "packageName": "com.falconcast.placeholder",
-      "versionCode": 1,
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/falconcast.apk"
+      "packageName": "com.falconnew.live",
+      "versionCode": 13,
+      "versionName": "4.3.3",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/FalconCast.apk"
+    },
+    {
+      "name": "Spotify",
+      "packageName": "com.spotify.tv.android",
+      "versionCode": 2340200,
+      "versionName": "1.134.2",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/Spotify.apk"
+    },
+    {
+      "name": "TV Bro",
+      "packageName": "com.phlox.tvwebbrowser.gecko",
+      "versionCode": 87,
+      "versionName": "3.1.1",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/TVBro.apk"
     },
     {
       "name": "NordVPN",
       "packageName": "com.nordvpn.android",
-      "versionCode": 1,
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/nordvpn.apk"
+      "versionCode": 1002191,
+      "versionName": "9.18.1+sideload-tv",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/NordVPN.apk"
     },
     {
       "name": "Downloader",
       "packageName": "com.esaba.downloader",
-      "versionCode": 1,
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/downloader.apk"
+      "versionCode": 52,
+      "versionName": "1.4.5-ForGoogleAndroidTV",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/Downloader.apk"
     }
   ]
 }
