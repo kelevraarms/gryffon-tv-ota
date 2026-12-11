@@ -1,9 +1,7 @@
-cd C:\dev\gryffon-tv-ota
-
-$manifestJson = @'
 {
-  "manifestVersion": "1.1.0",
-  "updatedAt": "2026-12-11T18:00:00Z",
+  "manifestVersion": "1.2.0",
+  "updatedAt": "2026-12-11T19:45:00Z",
+  "supportEmail": "gtv-support@kelevraitsolutions.com",
   "categories": [
     "All Live",
     "Motorsport",
@@ -19,23 +17,156 @@ $manifestJson = @'
     "Rugby",
     "Cricket"
   ],
-  "motorsportDisciplines": [
-    "All Motorsport",
-    "Formula 1",
-    "MotoGP & WorldSBK",
-    "NASCAR",
-    "IndyCar",
-    "Rally Racing (WRC / WRX)",
-    "Endurance (WEC / IMSA)",
-    "Formula E",
-    "Drag Racing (NHRA)"
-  ],
+  "divisionsBySport": {
+    "Motorsport": [
+      "All Motorsport",
+      "Formula 1",
+      "MotoGP & WorldSBK",
+      "NASCAR",
+      "IndyCar",
+      "Rally Racing (WRC / WRX)",
+      "Endurance (WEC / IMSA)",
+      "Formula E",
+      "Drag Racing (NHRA)"
+    ],
+    "Soccer": [
+      "All Soccer",
+      "Men's Senior",
+      "Women's Senior",
+      "U21 International"
+    ],
+    "Cycling": [
+      "All Cycling",
+      "UCI WorldTour",
+      "Grand Tours (Tour / Giro / Vuelta)",
+      "UCI Classics & Monuments",
+      "Cyclocross & Track",
+      "Mountain Bike & BMX"
+    ],
+    "American Football": [
+      "All Football",
+      "NFL",
+      "NCAA College Football",
+      "CFL & Spring Leagues"
+    ],
+    "Basketball": [
+      "All Basketball",
+      "NBA",
+      "WNBA",
+      "NCAA Men's & Women's",
+      "EuroLeague & FIBA"
+    ],
+    "Baseball": [
+      "All Baseball",
+      "MLB",
+      "MiLB & NCAA Baseball",
+      "NPB / KBO & World Baseball"
+    ],
+    "Ice Hockey": [
+      "All Hockey",
+      "NHL",
+      "AHL & NCAA Hockey",
+      "IIHF & European Leagues"
+    ],
+    "Tennis": [
+      "All Tennis",
+      "Grand Slams",
+      "ATP Tour",
+      "WTA Tour",
+      "Davis Cup & Laver Cup"
+    ],
+    "Golf": [
+      "All Golf",
+      "Majors",
+      "PGA Tour",
+      "LIV Golf",
+      "DP World Tour & LPGA"
+    ],
+    "Rugby": [
+      "All Rugby",
+      "Six Nations & International",
+      "Premiership & URC",
+      "Super Rugby",
+      "NRL & Super League"
+    ],
+    "Cricket": [
+      "All Cricket",
+      "ICC International",
+      "IPL",
+      "The Ashes & Test Series",
+      "Big Bash & T20 Leagues"
+    ],
+    "Combat & PPV": [
+      "All Combat",
+      "UFC & MMA",
+      "Championship Boxing",
+      "WWE & Pro Wrestling",
+      "Kickboxing & Muay Thai"
+    ]
+  },
+  "competitionsBySport": {
+    "Soccer": [
+      "All Competitions",
+      "FIFA World Cup & Qualifiers",
+      "UEFA Champions League (UCL)",
+      "UEFA Europa League (UEL)",
+      "UEFA Conference League",
+      "CONCACAF Champions Cup / Gold Cup",
+      "CONMEBOL Copa América / Libertadores",
+      "UEFA Euro / Nations League",
+      "Premier League / WSL",
+      "La Liga / Liga F",
+      "Serie A",
+      "Bundesliga",
+      "Ligue 1",
+      "MLS / NWSL",
+      "Liga MX",
+      "Domestic Cups (FA Cup / Copa del Rey)"
+    ],
+    "American Football": [
+      "All Competitions",
+      "Super Bowl & NFL Playoffs",
+      "AFC Conference",
+      "NFC Conference",
+      "Preseason & Regular Season",
+      "College Football Playoff (CFP) & Bowls",
+      "SEC / Big Ten / ACC / Big 12"
+    ],
+    "Basketball": [
+      "All Competitions",
+      "NBA Finals & Playoffs",
+      "NBA Cup (In-Season)",
+      "Eastern Conference",
+      "Western Conference",
+      "WNBA Finals & Playoffs",
+      "March Madness (NCAA Tournament)",
+      "EuroLeague Final Four & FIBA"
+    ],
+    "Baseball": [
+      "All Competitions",
+      "World Series & Postseason",
+      "American League (AL)",
+      "National League (NL)",
+      "All-Star Game & Spring Training",
+      "World Baseball Classic (WBC)",
+      "College World Series"
+    ],
+    "Ice Hockey": [
+      "All Competitions",
+      "Stanley Cup Finals & Playoffs",
+      "Eastern Conference",
+      "Western Conference",
+      "NHL Winter Classic & All-Star",
+      "IIHF World Championship",
+      "Frozen Four (NCAA)"
+    ]
+  },
   "matches": [
     {
       "id": "ms-f1-01",
       "sport": "Motorsport",
-      "competition": "FIA Formula 1 World Championship",
       "division": "Formula 1",
+      "competition": "FIA Formula 1 World Championship",
       "title": "Formula 1 Grand Prix — Race / Qualifying World Feed",
       "isLive": true,
       "startTime": "2026-12-11T19:00:00Z",
@@ -46,7 +177,7 @@ $manifestJson = @'
           "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
         },
         {
-          "label": "Feed 2 (Pit Lane / Data Channel)",
+          "label": "Feed 2 (Pit Lane / Driver Tracker)",
           "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
         }
       ]
@@ -54,8 +185,8 @@ $manifestJson = @'
     {
       "id": "ms-motogp-01",
       "sport": "Motorsport",
-      "competition": "FIM MotoGP World Championship",
       "division": "MotoGP & WorldSBK",
+      "competition": "FIM MotoGP World Championship",
       "title": "MotoGP Grand Prix — Main Race & Sprint Feed (MotoGP / Moto2 / Moto3)",
       "isLive": true,
       "startTime": "2026-12-11T13:00:00Z",
@@ -74,8 +205,8 @@ $manifestJson = @'
     {
       "id": "ms-nascar-01",
       "sport": "Motorsport",
-      "competition": "NASCAR Cup Series",
       "division": "NASCAR",
+      "competition": "NASCAR Cup Series",
       "title": "NASCAR Cup Series — Live Race Broadcast (Cup / Xfinity / Trucks)",
       "isLive": true,
       "startTime": "2026-12-11T19:30:00Z",
@@ -94,8 +225,8 @@ $manifestJson = @'
     {
       "id": "ms-indycar-01",
       "sport": "Motorsport",
-      "competition": "NTT IndyCar Series",
       "division": "IndyCar",
+      "competition": "NTT IndyCar Series",
       "title": "NTT IndyCar Series — Grand Prix & Oval Race Live",
       "isLive": true,
       "startTime": "2026-12-11T20:00:00Z",
@@ -110,8 +241,8 @@ $manifestJson = @'
     {
       "id": "ms-wrc-rally-01",
       "sport": "Motorsport",
-      "competition": "FIA World Rally Championship (WRC)",
       "division": "Rally Racing (WRC / WRX)",
+      "competition": "FIA World Rally Championship (WRC)",
       "title": "WRC Rally Live — All Stages & Power Stage Broadcast",
       "isLive": true,
       "startTime": "2026-12-11T12:30:00Z",
@@ -126,8 +257,8 @@ $manifestJson = @'
     {
       "id": "ms-wec-lemans-01",
       "sport": "Motorsport",
-      "competition": "FIA World Endurance Championship (WEC)",
       "division": "Endurance (WEC / IMSA)",
+      "competition": "FIA World Endurance Championship (WEC)",
       "title": "24 Hours of Le Mans — Full 24-Hour World Feed",
       "isLive": true,
       "startTime": "2026-12-11T14:00:00Z",
@@ -146,8 +277,8 @@ $manifestJson = @'
     {
       "id": "ms-imsa-rolex24-01",
       "sport": "Motorsport",
-      "competition": "IMSA WeatherTech SportsCar Championship",
       "division": "Endurance (WEC / IMSA)",
+      "competition": "IMSA WeatherTech SportsCar Championship",
       "title": "Rolex 24 at Daytona — Full 24-Hour Broadcast",
       "isLive": true,
       "startTime": "2026-12-11T18:30:00Z",
@@ -166,8 +297,8 @@ $manifestJson = @'
     {
       "id": "ms-formulae-01",
       "sport": "Motorsport",
-      "competition": "ABB FIA Formula E World Championship",
       "division": "Formula E",
+      "competition": "ABB FIA Formula E World Championship",
       "title": "Formula E E-Prix — Qualifying & Race Live",
       "isLive": true,
       "startTime": "2026-12-11T18:00:00Z",
@@ -182,8 +313,8 @@ $manifestJson = @'
     {
       "id": "ms-nhra-01",
       "sport": "Motorsport",
-      "competition": "NHRA Mission Foods Drag Racing",
       "division": "Drag Racing (NHRA)",
+      "competition": "NHRA Mission Foods Drag Racing",
       "title": "NHRA Drag Racing — Top Fuel & Funny Car Eliminations",
       "isLive": true,
       "startTime": "2026-12-11T21:00:00Z",
@@ -198,8 +329,8 @@ $manifestJson = @'
     {
       "id": "cyc-uci-worldtour-01",
       "sport": "Cycling",
-      "competition": "UCI WorldTour • Grand Tour & Classics",
-      "division": "Elite Men / Women",
+      "division": "UCI WorldTour",
+      "competition": "UCI WorldTour Stage Race",
       "title": "UCI WorldTour Live Peloton Feed — Mountain Stage",
       "isLive": true,
       "startTime": "2026-12-11T13:00:00Z",
@@ -216,10 +347,26 @@ $manifestJson = @'
       ]
     },
     {
+      "id": "cyc-grandtour-01",
+      "sport": "Cycling",
+      "division": "Grand Tours (Tour / Giro / Vuelta)",
+      "competition": "Grand Tour Broadcast",
+      "title": "Grand Tour Live — Queen Stage Summit Finish",
+      "isLive": true,
+      "startTime": "2026-12-11T14:15:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
       "id": "soc-ucl-mens-01",
       "sport": "Soccer",
-      "competition": "UEFA Champions League",
       "division": "Men's Senior",
+      "competition": "UEFA Champions League (UCL)",
       "title": "UEFA Champions League — Matchday Live",
       "isLive": true,
       "startTime": "2026-12-11T20:00:00Z",
@@ -236,13 +383,61 @@ $manifestJson = @'
       ]
     },
     {
-      "id": "soc-uwcl-womens-01",
+      "id": "soc-uel-mens-01",
       "sport": "Soccer",
-      "competition": "UEFA Women's Champions League / Global Women's",
+      "division": "Men's Senior",
+      "competition": "UEFA Europa League (UEL)",
+      "title": "UEFA Europa League — Knockout Round Live",
+      "isLive": true,
+      "startTime": "2026-12-11T20:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-concacaf-mens-01",
+      "sport": "Soccer",
+      "division": "Men's Senior",
+      "competition": "CONCACAF Champions Cup / Gold Cup",
+      "title": "CONCACAF International & Champions Cup Live",
+      "isLive": true,
+      "startTime": "2026-12-11T21:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (English / Spanish Dual Audio)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-wc-womens-01",
+      "sport": "Soccer",
       "division": "Women's Senior",
-      "title": "Global Women's Football — Live Fixture",
+      "competition": "FIFA World Cup & Qualifiers",
+      "title": "FIFA Women's World Cup & Qualifiers — Live Match",
       "isLive": true,
       "startTime": "2026-12-11T18:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (World Feed HD)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-uwcl-womens-01",
+      "sport": "Soccer",
+      "division": "Women's Senior",
+      "competition": "UEFA Champions League (UCL)",
+      "title": "UEFA Women's Champions League — Live Fixture",
+      "isLive": true,
+      "startTime": "2026-12-11T19:00:00Z",
       "quality": "1080p • 60FPS",
       "feeds": [
         {
@@ -254,15 +449,79 @@ $manifestJson = @'
     {
       "id": "soc-uefa-u21-01",
       "sport": "Soccer",
-      "competition": "UEFA European U21 / International Youth",
       "division": "U21 International",
-      "title": "International U21 Championship — Live Match",
+      "competition": "UEFA Euro / Nations League",
+      "title": "UEFA European U21 Championship — Live Match",
       "isLive": true,
       "startTime": "2026-12-11T17:00:00Z",
       "quality": "1080p • 50FPS",
       "feeds": [
         {
           "label": "Feed 1 (Stadium Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "fb-nfl-sb-01",
+      "sport": "American Football",
+      "division": "NFL",
+      "competition": "Super Bowl & NFL Playoffs",
+      "title": "NFL Postseason & Super Bowl Championship Live",
+      "isLive": true,
+      "startTime": "2026-12-11T23:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main US Network)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "bb-nba-playoffs-01",
+      "sport": "Basketball",
+      "division": "NBA",
+      "competition": "NBA Finals & Playoffs",
+      "title": "NBA Playoffs & Finals — Prime Time Broadcast",
+      "isLive": true,
+      "startTime": "2026-12-11T22:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (National Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "bsb-mlb-ws-01",
+      "sport": "Baseball",
+      "division": "MLB",
+      "competition": "World Series & Postseason",
+      "title": "MLB World Series & Postseason — Live Game Feed",
+      "isLive": true,
+      "startTime": "2026-12-11T23:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "hk-nhl-stanley-01",
+      "sport": "Ice Hockey",
+      "division": "NHL",
+      "competition": "Stanley Cup Finals & Playoffs",
+      "title": "NHL Stanley Cup Playoffs & Finals — Live Ice Feed",
+      "isLive": true,
+      "startTime": "2026-12-11T22:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Arena Broadcast)",
           "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
         }
       ]
@@ -273,6 +532,7 @@ $manifestJson = @'
       "id": "ch-f1-01",
       "name": "Sky Sports F1 / F1 TV 24/7",
       "group": "Motorsport",
+      "division": "Formula 1",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -286,6 +546,7 @@ $manifestJson = @'
       "id": "ch-motogp-01",
       "name": "MotoGP & WorldSBK 24/7 Channel",
       "group": "Motorsport",
+      "division": "MotoGP & WorldSBK",
       "status": "ON AIR",
       "quality": "1080p50",
       "feeds": [
@@ -299,6 +560,7 @@ $manifestJson = @'
       "id": "ch-nascar-indy-01",
       "name": "NASCAR & IndyCar Racing Network",
       "group": "Motorsport",
+      "division": "NASCAR",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -310,8 +572,9 @@ $manifestJson = @'
     },
     {
       "id": "ch-rally-endurance-01",
-      "name": "Rally.TV (WRC) & Endurance Racing 24/7",
+      "name": "Rally.TV (WRC) & WEC / IMSA Endurance 24/7",
       "group": "Motorsport",
+      "division": "Endurance (WEC / IMSA)",
       "status": "ON AIR",
       "quality": "1080p50",
       "feeds": [
@@ -325,6 +588,7 @@ $manifestJson = @'
       "id": "ch-cycling-01",
       "name": "UCI Cycling & Grand Tour TV",
       "group": "Cycling",
+      "division": "UCI WorldTour",
       "status": "ON AIR",
       "quality": "1080p50",
       "feeds": [
@@ -338,6 +602,7 @@ $manifestJson = @'
       "id": "ch-soccer-global-01",
       "name": "World Football 24/7 (Men's / Women's / U21)",
       "group": "Soccer",
+      "division": "Men's Senior",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -351,6 +616,7 @@ $manifestJson = @'
       "id": "ch-combat-01",
       "name": "Combat & PPV Arena",
       "group": "Combat & PPV",
+      "division": "UFC & MMA",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -364,6 +630,7 @@ $manifestJson = @'
       "id": "ch-us-sports-01",
       "name": "US Sports Prime (NFL / NBA / NHL / MLB)",
       "group": "American Football",
+      "division": "NFL",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -377,6 +644,7 @@ $manifestJson = @'
       "id": "ch-tennis-golf-01",
       "name": "ATP / WTA Tennis & PGA Tour Live",
       "group": "Tennis",
+      "division": "Grand Slams",
       "status": "ON AIR",
       "quality": "1080p60",
       "feeds": [
@@ -390,6 +658,7 @@ $manifestJson = @'
       "id": "ch-rugby-cricket-01",
       "name": "International Rugby & Cricket Hub",
       "group": "Rugby",
+      "division": "Six Nations & International",
       "status": "ON AIR",
       "quality": "1080p50",
       "feeds": [
@@ -401,9 +670,3 @@ $manifestJson = @'
     }
   ]
 }
-'@
-
-Set-Content -Path "sports-manifest.json" -Value $manifestJson -Encoding UTF8
-git add sports-manifest.json
-git commit -m "Add initial sports-manifest.json for Gryffon Sports"
-git push origin main
