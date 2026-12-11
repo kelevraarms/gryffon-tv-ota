@@ -1,0 +1,409 @@
+cd C:\dev\gryffon-tv-ota
+
+$manifestJson = @'
+{
+  "manifestVersion": "1.1.0",
+  "updatedAt": "2026-12-11T18:00:00Z",
+  "categories": [
+    "All Live",
+    "Motorsport",
+    "Cycling",
+    "Soccer",
+    "Combat & PPV",
+    "American Football",
+    "Basketball",
+    "Baseball",
+    "Ice Hockey",
+    "Tennis",
+    "Golf",
+    "Rugby",
+    "Cricket"
+  ],
+  "motorsportDisciplines": [
+    "All Motorsport",
+    "Formula 1",
+    "MotoGP & WorldSBK",
+    "NASCAR",
+    "IndyCar",
+    "Rally Racing (WRC / WRX)",
+    "Endurance (WEC / IMSA)",
+    "Formula E",
+    "Drag Racing (NHRA)"
+  ],
+  "matches": [
+    {
+      "id": "ms-f1-01",
+      "sport": "Motorsport",
+      "competition": "FIA Formula 1 World Championship",
+      "division": "Formula 1",
+      "title": "Formula 1 Grand Prix — Race / Qualifying World Feed",
+      "isLive": true,
+      "startTime": "2026-12-11T19:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Sky Sports F1 / F1TV Main)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (Pit Lane / Data Channel)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-motogp-01",
+      "sport": "Motorsport",
+      "competition": "FIM MotoGP World Championship",
+      "division": "MotoGP & WorldSBK",
+      "title": "MotoGP Grand Prix — Main Race & Sprint Feed (MotoGP / Moto2 / Moto3)",
+      "isLive": true,
+      "startTime": "2026-12-11T13:00:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (MotoGP VideoPass International)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (TNT Sports / WorldSBK Backup)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-nascar-01",
+      "sport": "Motorsport",
+      "competition": "NASCAR Cup Series",
+      "division": "NASCAR",
+      "title": "NASCAR Cup Series — Live Race Broadcast (Cup / Xfinity / Trucks)",
+      "isLive": true,
+      "startTime": "2026-12-11T19:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Primary US Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (In-Car / Battle Cam)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-indycar-01",
+      "sport": "Motorsport",
+      "competition": "NTT IndyCar Series",
+      "division": "IndyCar",
+      "title": "NTT IndyCar Series — Grand Prix & Oval Race Live",
+      "isLive": true,
+      "startTime": "2026-12-11T20:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-wrc-rally-01",
+      "sport": "Motorsport",
+      "competition": "FIA World Rally Championship (WRC)",
+      "division": "Rally Racing (WRC / WRX)",
+      "title": "WRC Rally Live — All Stages & Power Stage Broadcast",
+      "isLive": true,
+      "startTime": "2026-12-11T12:30:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Rally.TV World Stage Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-wec-lemans-01",
+      "sport": "Motorsport",
+      "competition": "FIA World Endurance Championship (WEC)",
+      "division": "Endurance (WEC / IMSA)",
+      "title": "24 Hours of Le Mans — Full 24-Hour World Feed",
+      "isLive": true,
+      "startTime": "2026-12-11T14:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (FIA WEC / Eurosport Main World Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (Hypercar / GT3 Pit Lane & Onboard)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-imsa-rolex24-01",
+      "sport": "Motorsport",
+      "competition": "IMSA WeatherTech SportsCar Championship",
+      "division": "Endurance (WEC / IMSA)",
+      "title": "Rolex 24 at Daytona — Full 24-Hour Broadcast",
+      "isLive": true,
+      "startTime": "2026-12-11T18:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (IMSA.tv International Flag-to-Flag)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (NBC / Peacock US Broadcast)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-formulae-01",
+      "sport": "Motorsport",
+      "competition": "ABB FIA Formula E World Championship",
+      "division": "Formula E",
+      "title": "Formula E E-Prix — Qualifying & Race Live",
+      "isLive": true,
+      "startTime": "2026-12-11T18:00:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Global Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ms-nhra-01",
+      "sport": "Motorsport",
+      "competition": "NHRA Mission Foods Drag Racing",
+      "division": "Drag Racing (NHRA)",
+      "title": "NHRA Drag Racing — Top Fuel & Funny Car Eliminations",
+      "isLive": true,
+      "startTime": "2026-12-11T21:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (NHRA.tv Track Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "cyc-uci-worldtour-01",
+      "sport": "Cycling",
+      "competition": "UCI WorldTour • Grand Tour & Classics",
+      "division": "Elite Men / Women",
+      "title": "UCI WorldTour Live Peloton Feed — Mountain Stage",
+      "isLive": true,
+      "startTime": "2026-12-11T13:00:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main World Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (Eurosport / Multi-Audio)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-ucl-mens-01",
+      "sport": "Soccer",
+      "competition": "UEFA Champions League",
+      "division": "Men's Senior",
+      "title": "UEFA Champions League — Matchday Live",
+      "isLive": true,
+      "startTime": "2026-12-11T20:00:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Primary HD)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "label": "Feed 2 (Backup)",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-uwcl-womens-01",
+      "sport": "Soccer",
+      "competition": "UEFA Women's Champions League / Global Women's",
+      "division": "Women's Senior",
+      "title": "Global Women's Football — Live Fixture",
+      "isLive": true,
+      "startTime": "2026-12-11T18:30:00Z",
+      "quality": "1080p • 60FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Main Broadcast)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "soc-uefa-u21-01",
+      "sport": "Soccer",
+      "competition": "UEFA European U21 / International Youth",
+      "division": "U21 International",
+      "title": "International U21 Championship — Live Match",
+      "isLive": true,
+      "startTime": "2026-12-11T17:00:00Z",
+      "quality": "1080p • 50FPS",
+      "feeds": [
+        {
+          "label": "Feed 1 (Stadium Feed)",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch-f1-01",
+      "name": "Sky Sports F1 / F1 TV 24/7",
+      "group": "Motorsport",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-motogp-01",
+      "name": "MotoGP & WorldSBK 24/7 Channel",
+      "group": "Motorsport",
+      "status": "ON AIR",
+      "quality": "1080p50",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-nascar-indy-01",
+      "name": "NASCAR & IndyCar Racing Network",
+      "group": "Motorsport",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-rally-endurance-01",
+      "name": "Rally.TV (WRC) & Endurance Racing 24/7",
+      "group": "Motorsport",
+      "status": "ON AIR",
+      "quality": "1080p50",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-cycling-01",
+      "name": "UCI Cycling & Grand Tour TV",
+      "group": "Cycling",
+      "status": "ON AIR",
+      "quality": "1080p50",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-soccer-global-01",
+      "name": "World Football 24/7 (Men's / Women's / U21)",
+      "group": "Soccer",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-combat-01",
+      "name": "Combat & PPV Arena",
+      "group": "Combat & PPV",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-us-sports-01",
+      "name": "US Sports Prime (NFL / NBA / NHL / MLB)",
+      "group": "American Football",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-tennis-golf-01",
+      "name": "ATP / WTA Tennis & PGA Tour Live",
+      "group": "Tennis",
+      "status": "ON AIR",
+      "quality": "1080p60",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "ch-rugby-cricket-01",
+      "name": "International Rugby & Cricket Hub",
+      "group": "Rugby",
+      "status": "ON AIR",
+      "quality": "1080p50",
+      "feeds": [
+        {
+          "label": "Stream 1",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        }
+      ]
+    }
+  ]
+}
+'@
+
+Set-Content -Path "sports-manifest.json" -Value $manifestJson -Encoding UTF8
+git add sports-manifest.json
+git commit -m "Add initial sports-manifest.json for Gryffon Sports"
+git push origin main
