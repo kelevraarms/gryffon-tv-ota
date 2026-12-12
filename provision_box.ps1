@@ -1,12 +1,13 @@
 param(
-    [string]$BoxIp = ""
+    [string]$BoxIp = "",
+    [switch]$IncludeOptional
 )
 
 $ErrorActionPreference = "Stop"
 
 if ($BoxIp -ne "") {
-    Write-Host "Connecting to Tanix W2 Pro at $BoxIp:5555..." -ForegroundColor Cyan
-    adb connect "$BoxIp`:5555"
+    Write-Host "Connecting to Tanix W2 Pro at $($BoxIp):5555..." -ForegroundColor Cyan
+    adb connect "$($BoxIp):5555"
 }
 
 Write-Host "Verifying ADB device connection..." -ForegroundColor Cyan
@@ -21,14 +22,17 @@ if (Test-Path ".\bootanimation.zip") {
     adb shell "su -c 'mount -o rw,remount /system 2>/dev/null || mount -o rw,remount /product 2>/dev/null; cp /sdcard/bootanimation.zip /system/media/bootanimation.zip && chmod 644 /system/media/bootanimation.zip && rm /sdcard/bootanimation.zip'"
 }
 
-# 2. Install Gryffon TV Launcher with all runtime permissions granted (-g)
+# 2. Install Gryffon TV Launcher v1.1.0 with all runtime permissions granted (-g)
 Write-Host "Installing GryffonTV-Launcher.apk..." -ForegroundColor Yellow
 adb install -r -g ".\GryffonTV-Launcher.apk"
 
-# 3. Install all 9 Core Apps
+# 3. Install all 12 Core Apps (v1.1.0)
 $CoreApks = @(
+    "GryffonSports.apk",
+    "YouTube.apk",
+    "Chrome.apk",
+    "Firefox.apk",
     "ClipBox.apk",
-    "AK47Sports.apk",
     "FalconCast.apk",
     "Spotify.apk",
     "TVBro.apk",
@@ -44,6 +48,17 @@ foreach ($apk in $CoreApks) {
         adb install -r -g ".\$apk"
     } else {
         Write-Warning "Missing $apk in staging folder — skipped."
+    }
+}
+
+# Optional: Install opt-in sideload apps only if -IncludeOptional is explicitly passed
+if ($IncludeOptional) {
+    $OptionalApks = @("AK47Sports.apk")
+    foreach ($apk in $OptionalApks) {
+        if (Test-Path ".\$apk") {
+            Write-Host "Installing optional app $apk..." -ForegroundColor Magenta
+            adb install -r -g ".\$apk"
+        }
     }
 }
 
