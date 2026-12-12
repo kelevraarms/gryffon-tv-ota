@@ -1,78 +1,125 @@
 {
+  "manifestVersion": "1.1.0",
   "launcher": {
     "name": "Gryffon TV",
     "packageName": "com.gryffontv.launcher",
-    "versionCode": 1,
-    "versionName": "1.0",
-    "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/GryffonTV-Launcher.apk"
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonTV-Launcher.apk",
+    "sha256": "9735432A545686F75A17DB0721D8B8F7A13D78C96E83244A4E71462360DF5FCC"
   },
   "bootAnimation": {
     "version": 1,
-    "zipUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/bootanimation.zip"
+    "zipUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/bootanimation.zip",
+    "sha256": "061E03088D018E0FFBF520DE85B45BFBF88ED2A62A966626B829F380C9516706"
   },
   "apps": [
+    {
+      "name": "Gryffon Sports",
+      "packageName": "com.gryffontv.sports",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonSports.apk",
+      "sha256": "248565E332405ECC566F2366D59D02E882BB8B1E280F00570031F28F6BDF4B48"
+    },
+    {
+      "name": "YouTube",
+      "packageName": "com.google.android.youtube.tv",
+      "versionCode": 712300320,
+      "versionName": "7.12.300",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/YouTube.apk",
+      "sha256": "643E41F19606575B3BE40125635E8DA23742D669E21068F307FBD54C7C8F15C7"
+    },
+    {
+      "name": "Google Chrome",
+      "packageName": "com.android.chrome",
+      "versionCode": 524912610,
+      "versionName": "106.0.5249.126",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Chrome.apk",
+      "sha256": "CC5593193891E478B79AAE185EF12F2D52A09FD888DC3C003953D7D1E0000D7C"
+    },
+    {
+      "name": "Firefox",
+      "packageName": "org.mozilla.firefox",
+      "versionCode": 2016199487,
+      "versionName": "161.0.1",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Firefox.apk",
+      "sha256": "FF6C4E9BFF4BAE5D8FD41B4CC89B34A6B5956C4A88CB23E51D7151E90A7BB275"
+    },
     {
       "name": "Clipbox",
       "packageName": "org.clipbox.player",
       "versionCode": 1632,
       "versionName": "1.6.3.2",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/ClipBox.apk"
-    },
-    {
-      "name": "AK47",
-      "packageName": "app.aksports.live",
-      "versionCode": 7,
-      "versionName": "1.6",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/AK47Sports.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/ClipBox.apk",
+      "sha256": "071E795DFA56A567C895D7346BA0215FDDC9B1CC7298C8F57CD65678C954E93E"
     },
     {
       "name": "Falcon Cast",
       "packageName": "com.falconnew.live",
       "versionCode": 13,
       "versionName": "4.3.3",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/FalconCast.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/FalconCast.apk",
+      "sha256": "F6E4D70B7FD61BDCCEA580E82703B7642EB48D9A42371F2DA255F4612605B97D"
     },
     {
       "name": "Spotify",
       "packageName": "com.spotify.tv.android",
       "versionCode": 2340200,
       "versionName": "1.134.2",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/Spotify.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Spotify.apk",
+      "sha256": "1A61EB9619ACCBD274D6AF4524DB3293FA638B4A1B599DF6F7F5A18BE796AD9E"
     },
     {
       "name": "TV Bro",
       "packageName": "com.phlox.tvwebbrowser.gecko",
       "versionCode": 87,
       "versionName": "3.1.1",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/TVBro.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/TVBro.apk",
+      "sha256": "524CEFE3FB6F21AFB04057A3E1508F1C6A69DCE1B70F50EDE2C8293D2DABCE0A"
     },
     {
       "name": "NordVPN",
       "packageName": "com.nordvpn.android",
       "versionCode": 1002191,
       "versionName": "9.18.1+sideload-tv",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/NordVPN.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/NordVPN.apk",
+      "sha256": "221A3C83A78B16C8D9437A74B767B030859D573B5B2E69C1A31635534B5A458D"
     },
     {
       "name": "Downloader",
       "packageName": "com.esaba.downloader",
       "versionCode": 52,
       "versionName": "1.4.5-ForGoogleAndroidTV",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/Downloader.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Downloader.apk",
+      "sha256": "E2337DBDF9049A7922CE1C9F9DC81C4C1BF5B6B0D1E76C1ADFDCCA77835E7C2B"
     },
     {
       "name": "VLC",
       "packageName": "org.videolan.vlc",
       "versionCode": 13070106,
       "versionName": "3.7.1",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/VLC.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/VLC.apk",
+      "sha256": "BEA9EA0CDECFD8F461EF305D2AFE5D1AC1459CFB9156ACCE2F615788A486DE74"
     },
     {
       "name": "Next Player",
       "packageName": "dev.anilbeesetti.nextplayer",
       "versionCode": 78,
       "versionName": "0.21.0",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.0.0/NextPlayer.apk"
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/NextPlayer.apk",
+      "sha256": "8E1D88A9F5E0C25AA10CF9A72B30A8055BC9DDAF5ED7234086FD848E62CE1C37"
+    }
+  ],
+  "optionalApps": [
+    {
+      "name": "AK47Sports",
+      "packageName": "app.aksports.live",
+      "versionCode": 7,
+      "versionName": "1.6",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/AK47Sports.apk",
+      "sha256": "155C60ABCA8963DE55D1C39D875B0DEFB331B948BD8C55C1EE2B7B2A65D66643",
+      "optional": true
     }
   ]
 }
