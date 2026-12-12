@@ -12,8 +12,23 @@ if ($BoxIp -ne "") {
 
 Write-Host "Verifying ADB device connection..." -ForegroundColor Cyan
 adb wait-for-device
-adb root
-Start-Sleep -Seconds 2
+
+# Attempt adb root safely without halting on userdebug/production SlimBOXtv builds
+$prevErrorAction = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+try {
+    $rootOutput = adb root 2>&1
+    if ($LASTEXITCODE -eq 0 -and $rootOutput -notmatch "cannot run as root") {
+        Write-Host "ADB root session active." -ForegroundColor DarkGreen
+        Start-Sleep -Seconds 2
+    } else {
+        Write-Host "ADB daemon running unprivileged ($rootOutput) — continuing via su..." -ForegroundColor DarkYellow
+    }
+} catch {
+    Write-Host "ADB root skipped — continuing via su..." -ForegroundColor DarkYellow
+} finally {
+    $ErrorActionPreference = $prevErrorAction
+}
 
 # 1. Install custom Gryffon TV boot animation
 if (Test-Path ".\bootanimation.zip") {
