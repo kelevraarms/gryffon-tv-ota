@@ -68,5 +68,37 @@ adb shell "cmd package set-home-activity com.gryffontv.launcher/.MainActivity"
 adb shell "appops set com.gryffontv.launcher REQUEST_INSTALL_PACKAGES allow"
 adb shell "appops set com.gryffontv.launcher SYSTEM_ALERT_WINDOW allow"
 
+# 5. Configure HDMI-CEC, Digital Audio Format, Display Sleep, & Media Permissions
+Write-Host "Configuring HDMI-CEC, Audio Passthrough, and Media App Permissions..." -ForegroundColor Cyan
+
+# Enable Android HDMI-CEC global controls (One-Touch Play, Auto-Wake, & System Audio Control)
+adb shell "settings put global hdmi_control_enabled 1"
+adb shell "settings put global hdmi_control_auto_wakeup_enabled 1"
+adb shell "settings put global hdmi_control_auto_device_off_enabled 1"
+adb shell "settings put global hdmi_system_audio_control_enabled 1"
+
+# Set Digital Surround Sound / Audio Passthrough to Auto (matches TV/AVR EDID capabilities)
+adb shell "settings put global encoded_surround_output 0"
+
+# Prevent Android system sleep from interrupting Gryffon TV's custom screensaver
+adb shell "settings put system screen_off_timeout 2147483647"
+adb shell "settings put secure sleep_timeout -1"
+
+# Grant external storage & media access to VLC, Next Player, ClipBox, and Downloader
+$MediaPackages = @(
+    "org.videolan.vlc",
+    "dev.anilbeesetti.nextplayer",
+    "org.clipbox.player",
+    "com.esaba.downloader"
+)
+
+foreach ($pkg in $MediaPackages) {
+    adb shell "appops set $pkg MANAGE_EXTERNAL_STORAGE allow 2>/dev/null || true"
+    adb shell "pm grant $pkg android.permission.READ_EXTERNAL_STORAGE 2>/dev/null || true"
+    adb shell "pm grant $pkg android.permission.WRITE_EXTERNAL_STORAGE 2>/dev/null || true"
+    adb shell "pm grant $pkg android.permission.READ_MEDIA_VIDEO 2>/dev/null || true"
+    adb shell "pm grant $pkg android.permission.READ_MEDIA_AUDIO 2>/dev/null || true"
+}
+
 Write-Host "Provisioning complete! Rebooting box into Gryffon TV First-Boot Setup..." -ForegroundColor Green
 adb reboot
