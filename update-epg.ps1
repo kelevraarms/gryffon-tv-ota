@@ -24,7 +24,7 @@ Write-Host "Loaded $($tvgIds.Count) channel ID match keys from gryffon-sports.m3
 
 # 2. Target country XMLTV feeds (handles both .xml and .xml.gz)
 $epgFeeds = @(
-    "https://iptv-org.github.io/epg/guides/us.xml",
+    "https://iptv-epg.org/files/epg-us.xml.gz",
     "https://iptv-epg.org/files/epg-gb.xml.gz",
     "https://iptv-epg.org/files/epg-es.xml.gz",
     "https://iptv-epg.org/files/epg-ca.xml.gz",
