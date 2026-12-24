@@ -11,6 +11,7 @@ RELEASE_TAG = "v1.1.0"
 # Core apps ordered by priority on the home dashboard and provisioning pipeline
 PRIORITY_APPS = {
     "gryffonsports": "Gryffon Sports",
+    "gryffonstudio": "Gryffon Studio",
     "crexify": "Crexify TV",
     "sportzx": "SportzX TV",
     "sportis": "SportzX TV",
