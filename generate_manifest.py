@@ -11,21 +11,33 @@ RELEASE_TAG = "v1.1.0"
 # Core apps ordered by priority on the home dashboard and provisioning pipeline
 PRIORITY_APPS = {
     "gryffonsports": "Gryffon Sports",
+    "crexify": "Crexify TV",
+    "sportzx": "SportzX TV",
+    "sportis": "SportzX TV",
     "youtube": "YouTube",
     "chrome": "Google Chrome",
     "firefox": "Firefox",
     "clipbox": "Clipbox",
-    "falcon": "Falcon Cast",
     "spotify": "Spotify",
-    "tvbro": "TV Bro",
     "nordvpn": "NordVPN",
     "downloader": "Downloader",
     "vlc": "VLC",
     "nextplayer": "Next Player",
 }
 
+# Packages to remove during provisioning / OTA sync
+REMOVED_PACKAGES = [
+    "com.tvbro.app",
+    "com.tvbro",
+    "com.falconnew.live",
+    "app.aksports.live",
+]
+
+# File/package stems excluded from core auto-install
+EXCLUDED_KEYWORDS = ("tvbro", "falcon", "ak47", "aksports")
+
 # Apps excluded from core auto-install and exposed as opt-in sideloads
-OPTIONAL_KEYWORDS = ("ak47",)
+OPTIONAL_KEYWORDS = ()
 
 
 def build_release_url(filename: str) -> str:
@@ -57,24 +69,26 @@ def scan_apks(folder_path: str):
     manifest = {
         "manifestVersion": "1.1.0",
         "launcher": {
-            "name": "Gryffon TV Launcher",
-            "versionCode": 2,
-            "versionName": "1.1.0",
+            "name": "Gryffon TV",
             "packageName": "com.gryffontv.launcher",
+            "versionCode": 1,
+            "versionName": "1.0",
             "apkUrl": build_release_url("GryffonTV-Launcher.apk"),
         },
         "bootAnimation": boot_entry,
+        "removePackages": REMOVED_PACKAGES,
         "apps": [],
         "optionalApps": [],
     }
 
     core_apps = []
     optional_apps = []
+    removed_pkg_set = {p.lower() for p in REMOVED_PACKAGES}
 
     for file in sorted(apk_dir.glob("*.apk")):
         try:
             apk = APK(str(file))
-            pkg_name = apk.get_package()
+            pkg_name = apk.get_package() or ""
             ver_code = int(apk.get_androidversion_code() or 1)
             ver_name = apk.get_androidversion_name() or "1.0"
             app_label = apk.get_app_name() or file.stem
@@ -83,15 +97,20 @@ def scan_apks(folder_path: str):
             lower_stem = file.stem.lower()
             lower_pkg = pkg_name.lower()
 
-            is_optional = any(k in lower_stem or k in lower_pkg for k in OPTIONAL_KEYWORDS)
+            if lower_pkg in removed_pkg_set or any(
+                k in lower_stem or k in lower_pkg for k in EXCLUDED_KEYWORDS
+            ):
+                print(f"[SKIP/REMOVE] {file.name} -> {pkg_name}")
+                continue
 
-            if is_optional:
-                app_label = "AK47Sports"
-            else:
-                for key, clean_name in PRIORITY_APPS.items():
-                    if key in lower_stem or key in lower_pkg:
-                        app_label = clean_name
-                        break
+            is_optional = bool(OPTIONAL_KEYWORDS) and any(
+                k in lower_stem or k in lower_pkg for k in OPTIONAL_KEYWORDS
+            )
+
+            for key, clean_name in PRIORITY_APPS.items():
+                if key in lower_stem or key in lower_pkg:
+                    app_label = clean_name
+                    break
 
             entry = {
                 "name": app_label,
@@ -116,7 +135,7 @@ def scan_apks(folder_path: str):
         except Exception as e:
             print(f"[FAIL] Could not parse {file.name}: {e}")
 
-    priority_keys = list(PRIORITY_APPS.values())
+    priority_keys = list(dict.fromkeys(PRIORITY_APPS.values()))
     core_apps.sort(
         key=lambda x: priority_keys.index(x["name"]) if x["name"] in priority_keys else 999
     )

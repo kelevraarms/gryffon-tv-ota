@@ -15,16 +15,18 @@
   },
   "removePackages": [
     "com.tvbro.app",
-    "com.tvbro"
+    "com.tvbro",
+    "com.falconnew.live",
+    "app.aksports.live"
   ],
   "apps": [
     {
-      "name": "AK47 Sports",
-      "packageName": "app.aksports.live",
-      "versionCode": 7,
-      "versionName": "1.6",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/AK47Sports.apk",
-      "sha256": "155C60ABCA8963DE55D1C39D875B0DEFB331B948BD8C55C1EE2B7B2A65D66643"
+      "name": "Crexify TV",
+      "packageName": "com.crexify.tv",
+      "versionCode": 12,
+      "versionName": "4.5",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Crexify TV (v4.5).apk",
+      "sha256": "3DCA0363893FD83171D325801DE690DBE42C05841E091D7934D57B621742B7B5"
     },
     {
       "name": "SportzX TV",
@@ -41,14 +43,6 @@
       "versionName": "1.6.3.2",
       "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/ClipBox.apk",
       "sha256": "071E795DFA56A567C895D7346BA0215FDDC9B1CC7298C8F57CD65678C954E93E"
-    },
-    {
-      "name": "Falcon Cast",
-      "packageName": "com.falconnew.live",
-      "versionCode": 13,
-      "versionName": "4.3.3",
-      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/FalconCast.apk",
-      "sha256": "F6E4D70B7FD61BDCCEA580E82703B7642EB48D9A42371F2DA255F4612605B97D"
     },
     {
       "name": "Spotify",
