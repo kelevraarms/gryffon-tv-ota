@@ -21,6 +21,14 @@
   ],
   "apps": [
     {
+      "name": "Gryffon Sports",
+      "packageName": "com.gryffontv.sports",
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "apkUrl": "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonSports.apk",
+      "sha256": "37559284217C5C36FCDB07207A97DE055AC029016E88B5077ED99769B4AD5D8D"
+    },
+    {
       "name": "Crexify TV",
       "packageName": "com.crexify.tv",
       "versionCode": 12,
