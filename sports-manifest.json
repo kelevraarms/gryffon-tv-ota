@@ -1,6 +1,9 @@
 ﻿{
-  "manifestVersion": "1.0.1",
-  "updatedAt": "2026-12-18T01:42:00Z",
+  "manifestVersion": "1.1.0",
+  "updatedAt": "2026-12-24T05:25:00Z",
+  "proxyUrl": "",
+  "defaultM3uUrl": "https://raw.githubusercontent.com/kelevraarms/gryffon-tv-ota/main/gryffon-sports.m3u",
+  "defaultEpgUrl": "https://raw.githubusercontent.com/kelevraarms/gryffon-tv-ota/main/gryffon-epg.xml",
   "matches": [],
   "channels": []
 }
