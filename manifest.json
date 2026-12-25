@@ -87,8 +87,8 @@
                  {
                      "name":  "VLC",
                      "packageName":  "org.videolan.vlc",
-                     "versionCode":  13070106,
-                     "versionName":  "3.7.1",
+                     "versionCode":  11070504,
+                     "versionName":  "1.7.5",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/VLC.apk",
                      "sha256":  "27D2F590F662F1FB15EF415B4DA1101040E6BB42BB145224B42F9D18527F432C"
                  },
@@ -118,9 +118,9 @@
                  },
                  {
                      "name":  "Firefox",
-                     "packageName":  "org.mozilla.firefox",
-                     "versionCode":  0,
-                     "versionName":  "1.0.0",
+                     "packageName":  "org.mozilla.tv.firefox",
+                     "versionCode":  50901844,
+                     "versionName":  "4.8",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Firefox.apk",
                      "sha256":  "8EB2DF9C0041A9CBFDA11722E593F1EEA74E17AEB596EB7D20E0FCD6F71FBB9E"
                  }
