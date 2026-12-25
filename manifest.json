@@ -1,4 +1,4 @@
-{
+﻿{
     "manifestVersion":  "1.1.0",
     "launcher":  {
                      "name":  "Gryffon TV",
@@ -53,7 +53,7 @@
                      "sha256":  "98AFE8B8C22C96C3B1021BFD9432E660A7CFAE209D5D308D21F41CB971D2F44F"
                  },
                  {
-                     "name": "ClipBox",
+                     "name":  "ClipBox",
                      "packageName":  "org.clipbox.player",
                      "versionCode":  1632,
                      "versionName":  "1.6.3.2",
@@ -99,6 +99,30 @@
                      "versionName":  "0.21.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/NextPlayer.apk",
                      "sha256":  "8E1D88A9F5E0C25AA10CF9A72B30A8055BC9DDAF5ED7234086FD848E62CE1C37"
+                 },
+                 {
+                     "name":  "YouTube",
+                     "packageName":  "com.google.android.youtube.tv",
+                     "versionCode":  0,
+                     "versionName":  "1.0.0",
+                     "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/YouTube.apk",
+                     "sha256":  "643E41F19606575B3BE40125635E8DA23742D669E21068F307FBD54C7C8F15C7"
+                 },
+                 {
+                     "name":  "Google Chrome",
+                     "packageName":  "com.android.chrome",
+                     "versionCode":  0,
+                     "versionName":  "1.0.0",
+                     "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Chrome.apk",
+                     "sha256":  "CC5593193891E478B79AAE185EF12F2D52A09FD888DC3C003953D7D1E0000D7C"
+                 },
+                 {
+                     "name":  "Firefox",
+                     "packageName":  "org.mozilla.firefox",
+                     "versionCode":  0,
+                     "versionName":  "1.0.0",
+                     "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Firefox.apk",
+                     "sha256":  "FF6C4E9BFF4BAE5D8FD41B4CC89B34A6B5956C4A88CB23E51D7151E90A7BB275"
                  }
              ],
     "optionalApps":  [
