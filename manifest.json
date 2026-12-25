@@ -23,7 +23,7 @@
                  {
                      "name":  "Gryffon Sports",
                      "packageName":  "com.gryffontv.sports",
-                     "versionCode":  2,
+                     "versionCode":  3,
                      "versionName":  "1.1.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonSports.apk",
                      "sha256":  "F663D3D2EDC3B93DDCBA900CB1B1E92E18B5025F31ECF1659DE2CDEB849E3C0F"
