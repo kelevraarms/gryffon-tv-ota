@@ -11,7 +11,7 @@
     "bootAnimation":  {
                           "version":  1,
                           "zipUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/bootanimation.zip",
-                          "sha256":  "061E03088D018E0FFBF520DE85B45BFBF88ED2A62A966626B829F380C9516706"
+                          "sha256":  "3EF12AB301029AF67496B05A04A19282B53FA371B149CD5812352EC575B42811"
                       },
     "removePackages":  [
                            "com.tvbro.app",
