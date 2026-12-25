@@ -1,4 +1,4 @@
-﻿{
+{
     "manifestVersion":  "1.1.0",
     "launcher":  {
                      "name":  "Gryffon TV",
@@ -53,7 +53,7 @@
                      "sha256":  "98AFE8B8C22C96C3B1021BFD9432E660A7CFAE209D5D308D21F41CB971D2F44F"
                  },
                  {
-                     "name":  "Clipbox",
+                     "name": "ClipBox",
                      "packageName":  "org.clipbox.player",
                      "versionCode":  1632,
                      "versionName":  "1.6.3.2",
