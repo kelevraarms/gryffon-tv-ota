@@ -90,7 +90,7 @@
                      "versionCode":  13070106,
                      "versionName":  "3.7.1",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/VLC.apk",
-                     "sha256":  "BEA9EA0CDECFD8F461EF305D2AFE5D1AC1459CFB9156ACCE2F615788A486DE74"
+                     "sha256":  "27D2F590F662F1FB15EF415B4DA1101040E6BB42BB145224B42F9D18527F432C"
                  },
                  {
                      "name":  "Next Player",
@@ -122,7 +122,7 @@
                      "versionCode":  0,
                      "versionName":  "1.0.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/Firefox.apk",
-                     "sha256":  "FF6C4E9BFF4BAE5D8FD41B4CC89B34A6B5956C4A88CB23E51D7151E90A7BB275"
+                     "sha256":  "8EB2DF9C0041A9CBFDA11722E593F1EEA74E17AEB596EB7D20E0FCD6F71FBB9E"
                  }
              ],
     "optionalApps":  [
