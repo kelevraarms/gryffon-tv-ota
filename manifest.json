@@ -3,7 +3,7 @@
     "launcher":  {
                      "name":  "Gryffon TV",
                      "packageName":  "com.gryffontv.launcher",
-                     "versionCode":  2,
+                     "versionCode":  3,
                      "versionName":  "1.1.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonTV-Launcher.apk",
                      "sha256":  "B6F7F73BCA7FECE666C62C6C931E8CC5D72432D768B0BF8728A6330F40809695"
