@@ -95,10 +95,10 @@
                  {
                      "name":  "Next Player",
                      "packageName":  "dev.anilbeesetti.nextplayer",
-                     "versionCode":  78,
-                     "versionName":  "0.21.0",
+                     "versionCode":  79,
+                     "versionName":  "0.22.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/NextPlayer.apk",
-                     "sha256":  "8E1D88A9F5E0C25AA10CF9A72B30A8055BC9DDAF5ED7234086FD848E62CE1C37"
+                     "sha256":  "709E3D2F68C4B80E53B3ACA126C98EBE73390B5A4DF5F5B389E4F13C4C1B1797"
                  },
                  {
                      "name":  "YouTube",
