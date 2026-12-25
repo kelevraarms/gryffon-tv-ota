@@ -6,7 +6,7 @@
                      "versionCode":  4,
                      "versionName":  "1.1.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonTV-Launcher.apk",
-                     "sha256":  "293336EFD4A03DAB382E9552E81B6BB83AE29837EC5F7D2F6BED7F65A263CDED"
+                     "sha256":  "D337548C576CEFD0F4BE551F68B3230DABD80B44974C7EAE3A622B62C9F70D5F"
                  },
     "bootAnimation":  {
                           "version":  1,
@@ -34,7 +34,7 @@
                      "versionCode":  3,
                      "versionName":  "1.1.0",
                      "apkUrl":  "https://github.com/kelevraarms/gryffon-tv-ota/releases/download/v1.1.0/GryffonStudio.apk",
-                     "sha256":  "92627C416C9B109F07A093561AD99D7C90E5202327FCEF279AD1C793687233C4"
+                     "sha256":  "2A2C6E59338813AFCCDE8620BEF344496313AEFB9FACC8356BDA349F9E180899"
                  },
                  {
                      "name":  "Crexify TV",
